@@ -1,0 +1,201 @@
+[
+  {
+    "id": "q1",
+    "title": "How to control fall armyworm in maize?",
+    "title_hi": "मक्के में फॉल आर्मीवॉर्म को कैसे नियंत्रित करें?",
+    "body": "My maize crop is heavily infested with fall armyworm. The larvae are eating through the leaves and entering the whorls. I've tried neem spray but it's not working. What should I do?",
+    "body_hi": "मेरी मक्के की फसल फॉल आर्मीवॉर्म से बुरी तरह प्रभावित है। लार्वा पत्तियों को खा रहे हैं। मैंने नीम का स्प्रे किया लेकिन काम नहीं किया। मुझे क्या करना चाहिए?",
+    "category": "Pest Control",
+    "category_hi": "कीट नियंत्रण",
+    "crop": "Maize",
+    "author": "Ramesh Kumar",
+    "authorRole": "Farmer",
+    "date": "2026-03-05",
+    "votes": 24,
+    "views": 156,
+    "answers": [
+      {
+        "id": "a1",
+        "body": "For fall armyworm, you should spray Chlorantraniliprole 18.5% SC @ 0.4ml/litre or Spinetoram 11.7% SC @ 0.5ml/litre. Apply the spray directly into the whorl in the evening hours for best results. Also, install pheromone traps at 5/acre to monitor adult moth population.",
+        "body_hi": "फॉल आर्मीवॉर्म के लिए, क्लोरेंट्रानिलीप्रोल 18.5% SC 0.4ml/लीटर या स्पिनेटोरम 11.7% SC 0.5ml/लीटर का छिड़काव करें। शाम के समय भुट्टे में सीधे स्प्रे करें। 5/एकड़ की दर से फेरोमोन ट्रैप भी लगाएं।",
+        "author": "Dr. Priya Singh",
+        "authorRole": "Expert",
+        "date": "2026-03-05",
+        "votes": 18,
+        "isExpert": true
+      },
+      {
+        "id": "a2",
+        "body": "I had the same problem last season. Along with chemical spray, I released Trichogramma egg parasitoid cards (6-8 cards/acre) at 10-day intervals. This biological control really helped reduce the next generation of armyworm. Also, avoid excess nitrogen fertilizer as it attracts the pest.",
+        "body_hi": "मुझे भी पिछले सीजन में यही समस्या थी। रासायनिक स्प्रे के साथ, ट्राइकोग्रामा कार्ड (6-8 कार्ड/एकड़) 10 दिन के अंतराल पर छोड़े। इससे बहुत मदद मिली।",
+        "author": "Suresh Patel",
+        "authorRole": "Farmer",
+        "date": "2026-03-06",
+        "votes": 12,
+        "isExpert": false
+      }
+    ]
+  },
+  {
+    "id": "q2",
+    "title": "When is the best time to apply urea to wheat?",
+    "title_hi": "गेहूं में यूरिया कब डालना चाहिए?",
+    "body": "I have sown HD-2967 wheat variety in November. When should I apply urea for top dressing? Is it better to apply in one go or split doses?",
+    "body_hi": "मैंने नवंबर में HD-2967 गेहूं की किस्म बोई है। टॉप ड्रेसिंग के लिए यूरिया कब डालूं? एक बार में या बांटकर डालना बेहतर है?",
+    "category": "Fertilizer",
+    "category_hi": "उर्वरक",
+    "crop": "Wheat",
+    "author": "Vikram Singh",
+    "authorRole": "Farmer",
+    "date": "2026-03-04",
+    "votes": 31,
+    "views": 203,
+    "answers": [
+      {
+        "id": "a3",
+        "body": "Always split urea application for wheat. Apply first dose (1/3 of total) at Crown Root Initiation stage (21 days after sowing, at first irrigation). Apply second dose (1/3) at tillering (40-45 days). Apply last dose (1/3) at boot/heading stage. This gives 20-25% more yield than one-time application. Use neem-coated urea for better nitrogen use efficiency.",
+        "body_hi": "गेहूं में यूरिया हमेशा बांटकर डालें। पहली खुराक (1/3) CRI अवस्था में (21 दिन बाद, पहली सिंचाई पर)। दूसरी (1/3) कल्ले फूटने पर (40-45 दिन)। आखिरी (1/3) बूट अवस्था पर। नीम लेपित यूरिया का उपयोग करें।",
+        "author": "Dr. Anand Sharma",
+        "authorRole": "Expert",
+        "date": "2026-03-04",
+        "votes": 27,
+        "isExpert": true
+      }
+    ]
+  },
+  {
+    "id": "q3",
+    "title": "Which onion variety is best for Kharif season?",
+    "title_hi": "खरीफ सीजन के लिए कौन सी प्याज की किस्म सबसे अच्छी है?",
+    "body": "I'm from Nashik district. Want to grow onion in Kharif. Which variety gives good yield and storage life? Also what spacing should I maintain?",
+    "body_hi": "मैं नासिक जिले से हूं। खरीफ में प्याज उगाना चाहता हूं। कौन सी किस्म अच्छी उपज और भंडारण क्षमता देती है? दूरी कितनी रखनी चाहिए?",
+    "category": "Crop Selection",
+    "category_hi": "फसल चयन",
+    "crop": "Onion",
+    "author": "Mahesh Jadhav",
+    "authorRole": "Farmer",
+    "date": "2026-03-03",
+    "votes": 15,
+    "views": 98,
+    "answers": [
+      {
+        "id": "a4",
+        "body": "For Kharif onion in Nashik, I recommend Agrifound Dark Red (ADR) or Baswant 780. These have good resistance to purple blotch and thrips. Maintain 15cm × 10cm spacing on raised beds. Transplant 6-8 week old seedlings. Important: apply Trichoderma viride before planting to prevent soil-borne diseases.",
+        "body_hi": "नासिक में खरीफ प्याज के लिए, Agrifound Dark Red (ADR) या बसवंत 780 अनुशंसित है। 15 सेमी × 10 सेमी दूरी पर उठी क्यारियों पर लगाएं। 6-8 सप्ताह की पौध रोपें।",
+        "author": "Dr. Meena Patil",
+        "authorRole": "Expert",
+        "date": "2026-03-03",
+        "votes": 11,
+        "isExpert": true
+      }
+    ]
+  },
+  {
+    "id": "q4",
+    "title": "How to increase sugarcane yield per hectare?",
+    "title_hi": "गन्ने की प्रति हेक्टेयर उपज कैसे बढ़ाएं?",
+    "body": "I'm getting only 60 tonnes/hectare of sugarcane. My neighbor gets 90+ tonnes. What techniques can help me increase my yield?",
+    "body_hi": "मुझे गन्ने की केवल 60 टन/हेक्टेयर उपज मिल रही है। मेरे पड़ोसी को 90+ टन मिलता है। कौन सी तकनीकें मेरी उपज बढ़ा सकती हैं?",
+    "category": "Yield Improvement",
+    "category_hi": "उपज सुधार",
+    "crop": "Sugarcane",
+    "author": "Rajesh Verma",
+    "authorRole": "Farmer",
+    "date": "2026-03-02",
+    "votes": 42,
+    "views": 312,
+    "answers": [
+      {
+        "id": "a5",
+        "body": "Here are proven techniques to boost sugarcane yield:\n1. Use Ring Pit Method of planting — proven to give 20-30% more yield\n2. Apply 300 kg Nitrogen, 80 kg P2O5, 80 kg K2O per hectare in splits\n3. Practice Trash Mulching to conserve moisture\n4. Intercrop with moong/cowpea for additional income + nitrogen fixation\n5. Timely earthing up at 45, 90, and 120 days\n6. Use drip irrigation — saves 40% water, increases yield by 25%\n7. Treat setts with Bavistin before planting",
+        "body_hi": "गन्ने की उपज बढ़ाने के सिद्ध तरीके:\n1. रिंग पिट विधि अपनाएं — 20-30% अधिक उपज\n2. 300 किग्रा N, 80 किग्रा P2O5, 80 किग्रा K2O प्रति हेक्टेयर\n3. ट्रैश मल्चिंग करें\n4. मूंग के साथ अंतरफसल करें\n5. 45, 90, 120 दिन पर मिट्टी चढ़ाएं\n6. ड्रिप सिंचाई अपनाएं",
+        "author": "Dr. Sunil Yadav",
+        "authorRole": "Expert",
+        "date": "2026-03-02",
+        "votes": 38,
+        "isExpert": true
+      }
+    ]
+  },
+  {
+    "id": "q5",
+    "title": "Yellow leaves on my rice crop — what's wrong?",
+    "title_hi": "मेरे धान की फसल में पत्तियां पीली हो रही हैं — क्या गलत है?",
+    "body": "My rice crop is at tillering stage but the lower leaves are turning yellow. The field has standing water. Is it a nutrient deficiency or disease?",
+    "body_hi": "मेरे धान की फसल कल्ले फूटने की अवस्था में है लेकिन निचली पत्तियां पीली हो रही हैं। खेत में पानी खड़ा है। क्या यह पोषक तत्व की कमी है या बीमारी?",
+    "category": "Plant Health",
+    "category_hi": "पौधा स्वास्थ्य",
+    "crop": "Rice",
+    "author": "Anil Mandal",
+    "authorRole": "Farmer",
+    "date": "2026-03-01",
+    "votes": 19,
+    "views": 145,
+    "answers": [
+      {
+        "id": "a6",
+        "body": "Yellowing of lower leaves in rice at tillering stage is most likely Nitrogen deficiency. Apply 20 kg urea/acre immediately as top dressing. However, if the yellowing starts from the leaf tip and has a V-shaped pattern, it could be bacterial leaf blight — in that case spray Streptocycline (1g/10L water). Also check for iron toxicity if your soil is acidic (pH < 5.5) — you'll see rust-colored spots along with yellowing.",
+        "body_hi": "कल्ले फूटने पर निचली पत्तियों का पीलापन नाइट्रोजन की कमी है। तुरंत 20 किग्रा यूरिया/एकड़ टॉप ड्रेसिंग करें। अगर पत्ती की नोक से V-आकार में पीलापन है तो बैक्टीरियल लीफ ब्लाइट हो सकती है — स्ट्रेप्टोसाइक्लिन (1g/10L) स्प्रे करें।",
+        "author": "Dr. Priya Singh",
+        "authorRole": "Expert",
+        "date": "2026-03-01",
+        "votes": 15,
+        "isExpert": true
+      }
+    ]
+  },
+  {
+    "id": "q6",
+    "title": "Best drip irrigation schedule for tomato?",
+    "title_hi": "टमाटर के लिए सबसे अच्छा ड्रिप सिंचाई शेड्यूल?",
+    "body": "I've installed drip irrigation for my tomato polyhouse. How many hours should I run it daily at different growth stages?",
+    "body_hi": "मैंने अपने टमाटर पॉलीहाउस में ड्रिप सिंचाई लगाई है। विभिन्न वृद्धि अवस्थाओं में प्रतिदिन कितने घंटे चलाना चाहिए?",
+    "category": "Irrigation",
+    "category_hi": "सिंचाई",
+    "crop": "Tomato",
+    "author": "Lakshmi Devi",
+    "authorRole": "Farmer",
+    "date": "2026-02-28",
+    "votes": 22,
+    "views": 178,
+    "answers": [
+      {
+        "id": "a7",
+        "body": "For polyhouse tomato with drip irrigation:\n- Seedling stage (0-20 days): 30 min/day, 2 LPH emitters\n- Vegetative stage (20-45 days): 45-60 min/day\n- Flowering (45-60 days): 60-90 min/day\n- Fruiting (60-90 days): 90-120 min/day\n\nRun fertigation twice a week with 19:19:19 at 5g/litre. Reduce watering 2 days before picking for better taste and shelf life. Monitor soil moisture with a tensiometer — maintain at 20-25 centibars.",
+        "body_hi": "पॉलीहाउस टमाटर में ड्रिप सिंचाई:\n- पौध अवस्था (0-20 दिन): 30 मिनट/दिन\n- शाकीय वृद्धि (20-45 दिन): 45-60 मिनट/दिन\n- फूल (45-60 दिन): 60-90 मिनट/दिन\n- फलन (60-90 दिन): 90-120 मिनट/दिन\n\nसप्ताह में दो बार 19:19:19 से फर्टिगेशन करें।",
+        "author": "Dr. Arvind Joshi",
+        "authorRole": "Expert",
+        "date": "2026-02-28",
+        "votes": 19,
+        "isExpert": true
+      }
+    ]
+  },
+  {
+    "id": "q7",
+    "title": "Is it profitable to grow cotton with current market rates?",
+    "title_hi": "वर्तमान बाजार दरों पर कपास उगाना लाभदायक है?",
+    "body": "Cotton MSP is ₹7,121/quintal for the upcoming season. My cost of production is around ₹4,500/quintal. Is it worth growing cotton or should I switch to soybean?",
+    "body_hi": "कपास का MSP ₹7,121/क्विंटल है। मेरी उत्पादन लागत लगभग ₹4,500/क्विंटल है। क्या कपास उगाना फायदेमंद है या सोयाबीन पर स्विच करूं?",
+    "category": "Market Advice",
+    "category_hi": "बाजार सलाह",
+    "crop": "Cotton",
+    "author": "Ganesh Rathore",
+    "authorRole": "Farmer",
+    "date": "2026-02-27",
+    "votes": 35,
+    "views": 267,
+    "answers": [
+      {
+        "id": "a8",
+        "body": "With ₹4,500/quintal cost and MSP of ₹7,121, you have a healthy 58% margin on cotton. However, consider: 1) Cotton is 150-180 days vs Soybean at 90-120 days — soybean allows a Rabi crop after. 2) If your land is black soil with good drainage, cotton is better. 3) You can grow soybean-wheat rotation for two cash crops. My suggestion: grow cotton on 60% area and soybean on 40% for risk diversification.",
+        "body_hi": "₹4,500/क्विंटल लागत और ₹7,121 MSP पर, कपास में 58% मार्जिन है। लेकिन: 1) कपास 150-180 दिन vs सोयाबीन 90-120 दिन। 2) काली मिट्टी पर कपास बेहतर। मेरा सुझाव: 60% क्षेत्र में कपास और 40% में सोयाबीन उगाएं।",
+        "author": "Dr. Priya Singh",
+        "authorRole": "Expert",
+        "date": "2026-02-27",
+        "votes": 29,
+        "isExpert": true
+      }
+    ]
+  }
+]

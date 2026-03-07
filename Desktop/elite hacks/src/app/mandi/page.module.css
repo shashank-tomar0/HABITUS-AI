@@ -1,0 +1,200 @@
+.page {
+  padding-bottom: var(--space-12);
+}
+
+.header {
+  background: linear-gradient(135deg, var(--amber-50) 0%, var(--green-50) 100%);
+  padding: var(--space-12) 0 var(--space-10);
+  border-bottom: 1px solid var(--border-light);
+}
+
+@media (prefers-color-scheme: dark) {
+  .header {
+    background: linear-gradient(135deg, rgba(245, 158, 11, 0.08) 0%, rgba(34, 197, 94, 0.08) 100%);
+  }
+}
+
+.title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin-bottom: var(--space-3);
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+}
+
+.controls {
+  position: sticky;
+  top: 64px;
+  z-index: 50;
+  background: var(--bg-primary);
+  border-bottom: 1px solid var(--border-light);
+  padding: var(--space-5) 0;
+  backdrop-filter: blur(12px);
+}
+
+.selectors {
+  display: flex;
+  gap: var(--space-4);
+}
+
+.marketHeader {
+  margin-bottom: var(--space-8);
+}
+
+.marketName {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: var(--space-1);
+}
+
+.marketLocation {
+  font-size: 0.95rem;
+  color: var(--text-tertiary);
+}
+
+.commodityGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+  gap: var(--space-6);
+}
+
+.commodityCard {
+  background: var(--bg-card);
+  border: 1.5px solid var(--border-light);
+  border-radius: var(--radius-xl);
+  padding: var(--space-6);
+  box-shadow: var(--shadow-card);
+  transition: all var(--transition-base);
+}
+
+.commodityCard:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-xl);
+  border-color: var(--amber-300);
+}
+
+.commHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: var(--space-4);
+}
+
+.commName {
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.commNameHi {
+  font-size: 0.85rem;
+  color: var(--text-tertiary);
+  font-family: var(--font-hindi);
+}
+
+.priceRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: var(--space-5);
+  gap: var(--space-4);
+}
+
+.priceMain {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.priceLabel {
+  font-size: 0.75rem;
+  color: var(--text-tertiary);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.priceValue {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+
+.priceChange {
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.priceUp {
+  color: var(--success);
+}
+
+.priceDown {
+  color: var(--danger);
+}
+
+.sparklineBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.sparklineLabel {
+  font-size: 0.7rem;
+  color: var(--text-tertiary);
+}
+
+.priceDetails {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-3);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--border-light);
+}
+
+.priceDetail {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.detailLabel {
+  font-size: 0.7rem;
+  color: var(--text-tertiary);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.detailValue {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 1.8rem;
+  }
+
+  .selectors {
+    flex-direction: column;
+  }
+
+  .commodityGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .priceDetails {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .priceRow {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

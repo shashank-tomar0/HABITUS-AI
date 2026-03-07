@@ -1,0 +1,140 @@
+[
+  {
+    "id": "p1",
+    "name": "Bharat Transport Co.",
+    "rating": 4.5,
+    "trips": 234,
+    "vehicles": [
+      "Truck (10T)",
+      "Mini Truck (3T)"
+    ],
+    "areas": [
+      "Delhi NCR",
+      "Punjab",
+      "Haryana"
+    ],
+    "pricePerKm": 18,
+    "phone": "+91 98xxx xxxxx"
+  },
+  {
+    "id": "p2",
+    "name": "Kisan Logistics",
+    "rating": 4.8,
+    "trips": 567,
+    "vehicles": [
+      "Truck (10T)",
+      "Truck (16T)",
+      "Tractor Trolley"
+    ],
+    "areas": [
+      "UP",
+      "Bihar",
+      "MP"
+    ],
+    "pricePerKm": 15,
+    "phone": "+91 97xxx xxxxx"
+  },
+  {
+    "id": "p3",
+    "name": "AgroMove Express",
+    "rating": 4.3,
+    "trips": 189,
+    "vehicles": [
+      "Refrigerated Van",
+      "Mini Truck (3T)"
+    ],
+    "areas": [
+      "Maharashtra",
+      "Gujarat",
+      "Rajasthan"
+    ],
+    "pricePerKm": 22,
+    "phone": "+91 96xxx xxxxx"
+  },
+  {
+    "id": "p4",
+    "name": "Green Fields Cargo",
+    "rating": 4.6,
+    "trips": 412,
+    "vehicles": [
+      "Truck (10T)",
+      "Truck (16T)",
+      "Container"
+    ],
+    "areas": [
+      "Karnataka",
+      "Tamil Nadu",
+      "AP"
+    ],
+    "pricePerKm": 16,
+    "phone": "+91 95xxx xxxxx"
+  },
+  {
+    "id": "p5",
+    "name": "Punjab Roadways Agri",
+    "rating": 4.7,
+    "trips": 891,
+    "vehicles": [
+      "Truck (10T)",
+      "Truck (20T)",
+      "Tractor Trolley"
+    ],
+    "areas": [
+      "Punjab",
+      "Haryana",
+      "HP"
+    ],
+    "pricePerKm": 14,
+    "phone": "+91 94xxx xxxxx"
+  },
+  {
+    "id": "p6",
+    "name": "Deccan Agri Movers",
+    "rating": 4.2,
+    "trips": 156,
+    "vehicles": [
+      "Mini Truck (3T)",
+      "Truck (10T)"
+    ],
+    "areas": [
+      "Maharashtra",
+      "Karnataka",
+      "Goa"
+    ],
+    "pricePerKm": 20,
+    "phone": "+91 93xxx xxxxx"
+  },
+  {
+    "id": "p7",
+    "name": "Eastern Harvest Transport",
+    "rating": 4.4,
+    "trips": 298,
+    "vehicles": [
+      "Truck (10T)",
+      "Boat Transport"
+    ],
+    "areas": [
+      "West Bengal",
+      "Odisha",
+      "Assam"
+    ],
+    "pricePerKm": 17,
+    "phone": "+91 92xxx xxxxx"
+  },
+  {
+    "id": "p8",
+    "name": "Rajasthan Kisan Vahini",
+    "rating": 4.1,
+    "trips": 178,
+    "vehicles": [
+      "Truck (10T)",
+      "Camel Cart (Local)"
+    ],
+    "areas": [
+      "Rajasthan",
+      "Gujarat"
+    ],
+    "pricePerKm": 13,
+    "phone": "+91 91xxx xxxxx"
+  }
+]

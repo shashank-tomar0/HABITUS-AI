@@ -1,0 +1,492 @@
+/* Crop Detail Page */
+
+.page {
+  padding-bottom: var(--space-12);
+}
+
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  padding: var(--space-4) 0;
+  color: var(--text-tertiary);
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: color var(--transition-fast);
+}
+
+.backLink:hover {
+  color: var(--green-600);
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(135deg, var(--green-50) 0%, var(--amber-50) 100%);
+  padding: var(--space-10) 0 var(--space-12);
+  border-bottom: 1px solid var(--border-light);
+}
+
+@media (prefers-color-scheme: dark) {
+  .hero {
+    background: linear-gradient(135deg, rgba(20, 83, 45, 0.15) 0%, rgba(120, 53, 15, 0.08) 100%);
+  }
+}
+
+.heroInner {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-8);
+  margin-bottom: var(--space-10);
+}
+
+.heroIcon {
+  font-size: 5rem;
+  flex-shrink: 0;
+}
+
+.heroInfo {
+  flex: 1;
+}
+
+.heroMeta {
+  display: flex;
+  gap: var(--space-2);
+  margin-bottom: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.heroTitle {
+  font-size: 2.5rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin-bottom: var(--space-1);
+}
+
+.heroTitleHi {
+  font-size: 1.2rem;
+  color: var(--text-tertiary);
+  font-family: var(--font-hindi);
+  margin-bottom: var(--space-4);
+}
+
+.heroDesc {
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  max-width: 650px;
+}
+
+/* Quick Stats */
+.quickStats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-4);
+}
+
+.quickStat {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  background: var(--bg-card);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4);
+  box-shadow: var(--shadow-sm);
+}
+
+.quickStatIcon {
+  font-size: 1.5rem;
+}
+
+.quickStatLabel {
+  font-size: 0.75rem;
+  color: var(--text-tertiary);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.quickStatValue {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+/* Tabs */
+.tabSection {
+  padding: var(--space-8) 0;
+}
+
+.tabBar {
+  display: flex;
+  gap: var(--space-1);
+  padding: var(--space-1);
+  background: var(--bg-tertiary);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-light);
+  margin-bottom: var(--space-8);
+  overflow-x: auto;
+}
+
+.tab {
+  padding: var(--space-3) var(--space-5);
+  border-radius: var(--radius-md);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-tertiary);
+  transition: all var(--transition-fast);
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.tab:hover {
+  color: var(--text-primary);
+  background: var(--bg-primary);
+}
+
+.tabActive {
+  background: var(--green-600);
+  color: white;
+  box-shadow: var(--shadow-sm);
+}
+
+.tabActive:hover {
+  background: var(--green-600);
+  color: white;
+}
+
+.tabContent {
+  animation: fadeIn 0.3s ease-out;
+}
+
+/* Panel Cards */
+.panelGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-6);
+}
+
+.panelCard {
+  background: var(--bg-card);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-xl);
+  padding: var(--space-6);
+  box-shadow: var(--shadow-card);
+}
+
+.panelCardTitle {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: var(--space-5);
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+/* States */
+.statesList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.stateChip {
+  padding: var(--space-2) var(--space-4);
+  background: var(--green-50);
+  color: var(--green-700);
+  border-radius: var(--radius-full);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+@media (prefers-color-scheme: dark) {
+  .stateChip {
+    background: rgba(34, 197, 94, 0.1);
+    color: var(--green-400);
+  }
+}
+
+/* Best Practices */
+.practiceList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.practiceItem {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.practiceCheck {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--green-100);
+  color: var(--green-700);
+  border-radius: var(--radius-full);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+/* Info Rows */
+.infoRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-3) 0;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.infoRow:last-child {
+  border-bottom: none;
+}
+
+.infoLabel {
+  font-size: 0.9rem;
+  color: var(--text-tertiary);
+  font-weight: 500;
+}
+
+.infoValue {
+  font-size: 0.9rem;
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+/* Irrigation */
+.irrigationBox {
+  padding: var(--space-4);
+  background: var(--green-50);
+  border-radius: var(--radius-lg);
+}
+
+.irrigationLevel {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-2);
+}
+
+.irrigationIcon {
+  font-size: 1.5rem;
+}
+
+.irrigationText {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--green-800);
+}
+
+.irrigationHi {
+  font-size: 0.9rem;
+  color: var(--green-700);
+  padding-left: 36px;
+}
+
+@media (prefers-color-scheme: dark) {
+  .irrigationBox {
+    background: rgba(34, 197, 94, 0.08);
+  }
+
+  .irrigationText {
+    color: var(--green-400);
+  }
+
+  .irrigationHi {
+    color: var(--green-300);
+  }
+}
+
+/* Pest Grid */
+.pestGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: var(--space-4);
+}
+
+.pestCard {
+  background: var(--bg-card);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition-base);
+}
+
+.pestCard:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.pestHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: var(--space-3);
+}
+
+.pestName {
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.pestNameHi {
+  font-size: 0.85rem;
+  color: var(--text-tertiary);
+  font-family: var(--font-hindi);
+}
+
+.pestTreatment {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--border-light);
+}
+
+.pestTreatmentLabel {
+  font-weight: 600;
+  margin-right: var(--space-2);
+}
+
+/* Fertilizer Timeline */
+.fertTimeline {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.fertItem {
+  display: flex;
+  gap: var(--space-5);
+  position: relative;
+}
+
+.fertDot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.fertDotInner {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--green-500), var(--green-700));
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.85rem;
+  box-shadow: 0 2px 8px rgba(34, 197, 94, 0.3);
+  z-index: 1;
+}
+
+.fertLine {
+  width: 2px;
+  flex: 1;
+  background: var(--green-200);
+  min-height: 30px;
+}
+
+.fertContent {
+  flex: 1;
+  background: var(--bg-card);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  margin-bottom: var(--space-4);
+  box-shadow: var(--shadow-sm);
+}
+
+.fertStage {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: var(--space-1);
+}
+
+.fertStageHi {
+  font-size: 0.85rem;
+  color: var(--text-tertiary);
+  font-family: var(--font-hindi);
+  margin-bottom: var(--space-3);
+}
+
+.fertDetails {
+  display: flex;
+  gap: var(--space-6);
+  flex-wrap: wrap;
+}
+
+.fertDetail {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.fertDetailLabel {
+  font-size: 0.75rem;
+  color: var(--text-tertiary);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.fertDetailValue {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--green-700);
+}
+
+@media (prefers-color-scheme: dark) {
+  .fertDetailValue {
+    color: var(--green-400);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .heroInner {
+    flex-direction: column;
+  }
+
+  .heroIcon {
+    font-size: 3.5rem;
+  }
+
+  .heroTitle {
+    font-size: 1.8rem;
+  }
+
+  .quickStats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .panelGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .pestGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .tabBar {
+    overflow-x: auto;
+  }
+
+  .fertDetails {
+    flex-direction: column;
+  }
+}

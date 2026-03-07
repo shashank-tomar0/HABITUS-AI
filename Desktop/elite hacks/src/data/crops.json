@@ -1,0 +1,838 @@
+[
+  {
+    "id": "rice",
+    "name_en": "Rice (Paddy)",
+    "name_hi": "चावल (धान)",
+    "emoji": "🌾",
+    "season": "Kharif",
+    "season_hi": "खरीफ",
+    "duration": "120-150 days",
+    "image": "/crops/rice.jpg",
+    "soil_type": "Clay loam, alluvial",
+    "soil_type_hi": "चिकनी दोमट, जलोढ़",
+    "water_needs": "High — Standing water required",
+    "water_needs_hi": "अधिक — खड़े पानी की आवश्यकता",
+    "temperature": "20-35°C",
+    "altitude": "Sea level to 2000m",
+    "states": [
+      "West Bengal",
+      "Punjab",
+      "Uttar Pradesh",
+      "Andhra Pradesh",
+      "Tamil Nadu"
+    ],
+    "yield_per_hectare": "3-6 tonnes",
+    "description_en": "Rice is the staple food of India and the most important Kharif crop. It requires warm, humid conditions with abundant water supply. India is the second-largest producer of rice globally.",
+    "description_hi": "चावल भारत का मुख्य भोजन है और सबसे महत्वपूर्ण खरीफ फसल है। इसके लिए गर्म, आर्द्र परिस्थितियों और प्रचुर मात्रा में पानी की आवश्यकता होती है।",
+    "best_practices": [
+      "Use certified seeds from authorized dealers",
+      "Maintain 2-5 cm standing water during tillering stage",
+      "Apply balanced NPK fertilizers at recommended intervals",
+      "Practice alternate wetting and drying (AWD) to save water",
+      "Monitor regularly for blast and sheath blight diseases"
+    ],
+    "best_practices_hi": [
+      "अधिकृत डीलरों से प्रमाणित बीज का उपयोग करें",
+      "कल्ले फूटने की अवस्था में 2-5 सेमी खड़ा पानी बनाए रखें",
+      "अनुशंसित अंतराल पर संतुलित NPK उर्वरक डालें",
+      "पानी बचाने के लिए AWD तकनीक अपनाएं",
+      "ब्लास्ट और शीथ ब्लाइट रोगों पर नियमित निगरानी रखें"
+    ],
+    "pests": [
+      {
+        "name": "Stem Borer",
+        "name_hi": "तना छेदक",
+        "severity": "High",
+        "treatment": "Apply Carbofuran 3G or Cartap hydrochloride"
+      },
+      {
+        "name": "Brown Plant Hopper",
+        "name_hi": "भूरा फुदका",
+        "severity": "High",
+        "treatment": "Spray Imidacloprid or Thiamethoxam"
+      },
+      {
+        "name": "Leaf Folder",
+        "name_hi": "पत्ती लपेटक",
+        "severity": "Medium",
+        "treatment": "Spray Chlorantraniliprole"
+      },
+      {
+        "name": "Blast Disease",
+        "name_hi": "ब्लास्ट रोग",
+        "severity": "High",
+        "treatment": "Apply Tricyclazole or Isoprothiolane"
+      }
+    ],
+    "fertilizer_schedule": [
+      {
+        "stage": "Basal (Before Transplanting)",
+        "stage_hi": "आधारभूत (रोपाई से पहले)",
+        "npk": "40-40-40 kg/ha",
+        "timing": "At transplanting"
+      },
+      {
+        "stage": "Tillering",
+        "stage_hi": "कल्ले फूटना",
+        "npk": "40-0-0 kg/ha",
+        "timing": "21 days after transplanting"
+      },
+      {
+        "stage": "Panicle Initiation",
+        "stage_hi": "बाली निकलना",
+        "npk": "40-0-0 kg/ha",
+        "timing": "42 days after transplanting"
+      }
+    ]
+  },
+  {
+    "id": "wheat",
+    "name_en": "Wheat",
+    "name_hi": "गेहूं",
+    "emoji": "🌿",
+    "season": "Rabi",
+    "season_hi": "रबी",
+    "duration": "120-150 days",
+    "image": "/crops/wheat.jpg",
+    "soil_type": "Well-drained loam, clay loam",
+    "soil_type_hi": "अच्छी जल निकासी वाली दोमट",
+    "water_needs": "Moderate — 4-6 irrigations",
+    "water_needs_hi": "मध्यम — 4-6 सिंचाई",
+    "temperature": "10-25°C",
+    "altitude": "Plains to 3000m",
+    "states": [
+      "Punjab",
+      "Haryana",
+      "Uttar Pradesh",
+      "Madhya Pradesh",
+      "Rajasthan"
+    ],
+    "yield_per_hectare": "4-6 tonnes",
+    "description_en": "Wheat is India's second most important cereal crop and the primary Rabi crop. It thrives in cool, moist weather during vegetative growth and warm, dry conditions during ripening.",
+    "description_hi": "गेहूं भारत की दूसरी सबसे महत्वपूर्ण अनाज फसल और प्रमुख रबी फसल है। यह शाकीय वृद्धि के दौरान ठंडे, नम मौसम में अच्छी तरह बढ़ती है।",
+    "best_practices": [
+      "Sow by mid-November for optimal yields",
+      "Ensure first irrigation (Crown Root Initiation) at 21 days",
+      "Use zero-tillage technology to save time and costs",
+      "Apply zinc sulfate if soil is zinc-deficient",
+      "Harvest when grain moisture is 12-14%"
+    ],
+    "best_practices_hi": [
+      "इष्टतम उपज के लिए नवंबर के मध्य तक बुवाई करें",
+      "21 दिन में पहली सिंचाई (CRI) सुनिश्चित करें",
+      "समय और लागत बचाने के लिए जीरो-टिलेज तकनीक अपनाएं",
+      "जिंक की कमी वाली मिट्टी में जिंक सल्फेट डालें",
+      "दाने में 12-14% नमी होने पर कटाई करें"
+    ],
+    "pests": [
+      {
+        "name": "Aphids",
+        "name_hi": "माहू",
+        "severity": "High",
+        "treatment": "Spray Dimethoate or Imidacloprid"
+      },
+      {
+        "name": "Termites",
+        "name_hi": "दीमक",
+        "severity": "Medium",
+        "treatment": "Seed treatment with Chlorpyrifos"
+      },
+      {
+        "name": "Yellow Rust",
+        "name_hi": "पीला रतुआ",
+        "severity": "High",
+        "treatment": "Spray Propiconazole"
+      },
+      {
+        "name": "Karnal Bunt",
+        "name_hi": "करनाल बंट",
+        "severity": "Low",
+        "treatment": "Seed treatment with Carboxin + Thiram"
+      }
+    ],
+    "fertilizer_schedule": [
+      {
+        "stage": "Basal",
+        "stage_hi": "बुवाई के समय",
+        "npk": "60-60-40 kg/ha",
+        "timing": "At sowing"
+      },
+      {
+        "stage": "First Top Dressing",
+        "stage_hi": "पहली टॉप ड्रेसिंग",
+        "npk": "30-0-0 kg/ha",
+        "timing": "At first irrigation (21 days)"
+      },
+      {
+        "stage": "Second Top Dressing",
+        "stage_hi": "दूसरी टॉप ड्रेसिंग",
+        "npk": "30-0-0 kg/ha",
+        "timing": "At second irrigation (45 days)"
+      }
+    ]
+  },
+  {
+    "id": "sugarcane",
+    "name_en": "Sugarcane",
+    "name_hi": "गन्ना",
+    "emoji": "🎋",
+    "season": "Kharif",
+    "season_hi": "खरीफ",
+    "duration": "10-12 months",
+    "image": "/crops/sugarcane.jpg",
+    "soil_type": "Deep loam, well-drained",
+    "soil_type_hi": "गहरी दोमट, अच्छी जल निकासी",
+    "water_needs": "Very High — 8-10 irrigations",
+    "water_needs_hi": "बहुत अधिक — 8-10 सिंचाई",
+    "temperature": "20-35°C",
+    "altitude": "Plains",
+    "states": [
+      "Uttar Pradesh",
+      "Maharashtra",
+      "Karnataka",
+      "Tamil Nadu",
+      "Gujarat"
+    ],
+    "yield_per_hectare": "70-100 tonnes",
+    "description_en": "Sugarcane is a major cash crop of India, primarily grown in tropical and subtropical regions. It is the primary source of sugar and also used for jaggery, ethanol, and biofuel production.",
+    "description_hi": "गन्ना भारत की प्रमुख नकदी फसल है, जो मुख्य रूप से उष्णकटिबंधीय और उपोष्णकटिबंधीय क्षेत्रों में उगाई जाती है।",
+    "best_practices": [
+      "Use healthy, disease-free seed cane (setts)",
+      "Plant in February-March for spring planting",
+      "Earthing up is essential for root development",
+      "Practice trash mulching to conserve moisture",
+      "Intercrop with short-duration crops like moong"
+    ],
+    "best_practices_hi": [
+      "स्वस्थ, रोग मुक्त बीज गन्ने का उपयोग करें",
+      "वसंत बुवाई के लिए फरवरी-मार्च में बोएं",
+      "जड़ विकास के लिए मिट्टी चढ़ाना आवश्यक है",
+      "नमी बचाने के लिए पत्तियों की मल्चिंग करें",
+      "मूंग जैसी अल्पकालिक फसलों के साथ अंतरफसल करें"
+    ],
+    "pests": [
+      {
+        "name": "Early Shoot Borer",
+        "name_hi": "प्रारंभिक तना छेदक",
+        "severity": "High",
+        "treatment": "Apply Phorate 10G or light traps"
+      },
+      {
+        "name": "Top Borer",
+        "name_hi": "शीर्ष छेदक",
+        "severity": "Medium",
+        "treatment": "Release Trichogramma cards"
+      },
+      {
+        "name": "Red Rot",
+        "name_hi": "लाल सड़न",
+        "severity": "High",
+        "treatment": "Use resistant varieties, treat setts with fungicide"
+      },
+      {
+        "name": "Whitefly",
+        "name_hi": "सफेद मक्खी",
+        "severity": "Medium",
+        "treatment": "Spray Acetamiprid"
+      }
+    ],
+    "fertilizer_schedule": [
+      {
+        "stage": "Basal",
+        "stage_hi": "बुवाई के समय",
+        "npk": "50-60-60 kg/ha",
+        "timing": "At planting"
+      },
+      {
+        "stage": "First Top Dressing",
+        "stage_hi": "पहली टॉप ड्रेसिंग",
+        "npk": "75-0-0 kg/ha",
+        "timing": "45 days after planting"
+      },
+      {
+        "stage": "Second Top Dressing",
+        "stage_hi": "दूसरी टॉप ड्रेसिंग",
+        "npk": "75-0-0 kg/ha",
+        "timing": "90 days after planting"
+      }
+    ]
+  },
+  {
+    "id": "cotton",
+    "name_en": "Cotton",
+    "name_hi": "कपास",
+    "emoji": "☁️",
+    "season": "Kharif",
+    "season_hi": "खरीफ",
+    "duration": "150-180 days",
+    "image": "/crops/cotton.jpg",
+    "soil_type": "Black cotton soil, alluvial",
+    "soil_type_hi": "काली मिट्टी, जलोढ़",
+    "water_needs": "Moderate — 6-8 irrigations",
+    "water_needs_hi": "मध्यम — 6-8 सिंचाई",
+    "temperature": "25-35°C",
+    "altitude": "Plains",
+    "states": [
+      "Gujarat",
+      "Maharashtra",
+      "Telangana",
+      "Karnataka",
+      "Madhya Pradesh"
+    ],
+    "yield_per_hectare": "1.5-3 tonnes (seed cotton)",
+    "description_en": "Cotton, known as 'White Gold', is India's most important fiber crop. India is the largest producer of cotton globally, with both Bt and Non-Bt varieties being cultivated.",
+    "description_hi": "कपास, जिसे 'सफेद सोना' कहा जाता है, भारत की सबसे महत्वपूर्ण रेशेदार फसल है। भारत विश्व में कपास का सबसे बड़ा उत्पादक है।",
+    "best_practices": [
+      "Use Bt cotton varieties for bollworm resistance",
+      "Maintain 90cm × 60cm spacing",
+      "Install yellow sticky traps for whitefly monitoring",
+      "Practice integrated pest management (IPM)",
+      "Defoliate before machine picking if applicable"
+    ],
+    "best_practices_hi": [
+      "बॉलवर्म प्रतिरोध के लिए Bt कपास किस्मों का उपयोग करें",
+      "90 सेमी × 60 सेमी दूरी बनाए रखें",
+      "सफेद मक्खी निगरानी के लिए पीले चिपचिपे जाल लगाएं",
+      "एकीकृत कीट प्रबंधन (IPM) अपनाएं",
+      "मशीन से चुनाई से पहले पत्ती गिराएं"
+    ],
+    "pests": [
+      {
+        "name": "American Bollworm",
+        "name_hi": "अमेरिकी बॉलवर्म",
+        "severity": "High",
+        "treatment": "Spray Emamectin Benzoate or use Bt varieties"
+      },
+      {
+        "name": "Pink Bollworm",
+        "name_hi": "गुलाबी बॉलवर्म",
+        "severity": "High",
+        "treatment": "Pheromone traps + Spinosad spray"
+      },
+      {
+        "name": "Whitefly",
+        "name_hi": "सफेद मक्खी",
+        "severity": "High",
+        "treatment": "Spray Diafenthiuron or Spiromesifen"
+      },
+      {
+        "name": "Jassids",
+        "name_hi": "जैसिड",
+        "severity": "Medium",
+        "treatment": "Spray Acetamiprid"
+      }
+    ],
+    "fertilizer_schedule": [
+      {
+        "stage": "Basal",
+        "stage_hi": "बुवाई के समय",
+        "npk": "20-40-20 kg/ha",
+        "timing": "At sowing"
+      },
+      {
+        "stage": "Squaring Stage",
+        "stage_hi": "कली बनना",
+        "npk": "40-0-0 kg/ha",
+        "timing": "30 days after sowing"
+      },
+      {
+        "stage": "Flowering",
+        "stage_hi": "फूल आना",
+        "npk": "40-0-20 kg/ha",
+        "timing": "60 days after sowing"
+      }
+    ]
+  },
+  {
+    "id": "tomato",
+    "name_en": "Tomato",
+    "name_hi": "टमाटर",
+    "emoji": "🍅",
+    "season": "Rabi / Year-round",
+    "season_hi": "रबी / वर्षभर",
+    "duration": "60-90 days",
+    "image": "/crops/tomato.jpg",
+    "soil_type": "Sandy loam, well-drained",
+    "soil_type_hi": "बलुई दोमट, अच्छी जल निकासी",
+    "water_needs": "Moderate — Drip irrigation recommended",
+    "water_needs_hi": "मध्यम — ड्रिप सिंचाई अनुशंसित",
+    "temperature": "20-30°C",
+    "altitude": "Plains to 1500m",
+    "states": [
+      "Andhra Pradesh",
+      "Madhya Pradesh",
+      "Karnataka",
+      "Gujarat",
+      "Odisha"
+    ],
+    "yield_per_hectare": "25-40 tonnes",
+    "description_en": "Tomato is one of the most important vegetable crops in India, grown widely in both open fields and polyhouses. It is rich in vitamins A and C and has high market demand year-round.",
+    "description_hi": "टमाटर भारत की सबसे महत्वपूर्ण सब्जी फसलों में से एक है, जो खुले खेतों और पॉलीहाउस दोनों में व्यापक रूप से उगाई जाती है।",
+    "best_practices": [
+      "Use hybrid varieties for higher yield",
+      "Stake plants for better fruit quality",
+      "Mulch with black plastic to control weeds",
+      "Adopt drip irrigation for water efficiency",
+      "Harvest when fruits are 50% ripe for long transport"
+    ],
+    "best_practices_hi": [
+      "अधिक उपज के लिए संकर किस्मों का उपयोग करें",
+      "बेहतर फल गुणवत्ता के लिए पौधों को सहारा दें",
+      "खरपतवार नियंत्रण के लिए काले प्लास्टिक से मल्चिंग करें",
+      "पानी की दक्षता के लिए ड्रिप सिंचाई अपनाएं",
+      "लंबी दूरी के परिवहन के लिए 50% पके फलों की तुड़ाई करें"
+    ],
+    "pests": [
+      {
+        "name": "Fruit Borer",
+        "name_hi": "फल छेदक",
+        "severity": "High",
+        "treatment": "Spray Indoxacarb or Chlorantraniliprole"
+      },
+      {
+        "name": "Leaf Curl Virus",
+        "name_hi": "पत्ती मोड़ विषाणु",
+        "severity": "High",
+        "treatment": "Control whitefly vectors, use resistant varieties"
+      },
+      {
+        "name": "Early Blight",
+        "name_hi": "अगेती अंगमारी",
+        "severity": "Medium",
+        "treatment": "Spray Mancozeb or Chlorothalonil"
+      },
+      {
+        "name": "Nematodes",
+        "name_hi": "सूत्रकृमि",
+        "severity": "Medium",
+        "treatment": "Soil treatment with Carbofuran"
+      }
+    ],
+    "fertilizer_schedule": [
+      {
+        "stage": "Basal (Before Transplanting)",
+        "stage_hi": "रोपाई से पहले",
+        "npk": "25-60-60 kg/ha",
+        "timing": "At transplanting"
+      },
+      {
+        "stage": "Vegetative",
+        "stage_hi": "शाकीय वृद्धि",
+        "npk": "25-0-0 kg/ha",
+        "timing": "30 days after transplanting"
+      },
+      {
+        "stage": "Fruiting",
+        "stage_hi": "फलन",
+        "npk": "25-0-30 kg/ha",
+        "timing": "50 days after transplanting"
+      }
+    ]
+  },
+  {
+    "id": "potato",
+    "name_en": "Potato",
+    "name_hi": "आलू",
+    "emoji": "🥔",
+    "season": "Rabi",
+    "season_hi": "रबी",
+    "duration": "90-120 days",
+    "image": "/crops/potato.jpg",
+    "soil_type": "Sandy loam, well-drained",
+    "soil_type_hi": "बलुई दोमट, अच्छी जल निकासी",
+    "water_needs": "Moderate — 8-12 irrigations",
+    "water_needs_hi": "मध्यम — 8-12 सिंचाई",
+    "temperature": "15-25°C",
+    "altitude": "Plains to 3500m",
+    "states": [
+      "Uttar Pradesh",
+      "West Bengal",
+      "Bihar",
+      "Gujarat",
+      "Punjab"
+    ],
+    "yield_per_hectare": "25-35 tonnes",
+    "description_en": "Potato is the most important vegetable crop in India and a key food security crop. India is the second-largest potato producer in the world. It is grown as a Rabi crop in the plains.",
+    "description_hi": "आलू भारत की सबसे महत्वपूर्ण सब्जी फसल और खाद्य सुरक्षा की दृष्टि से महत्वपूर्ण फसल है। भारत विश्व में आलू का दूसरा सबसे बड़ा उत्पादक है।",
+    "best_practices": [
+      "Use certified disease-free seed tubers",
+      "Maintain proper earthing up for tuber development",
+      "Avoid waterlogging — causes tuber rot",
+      "Store in cold storage at 2-4°C for processing",
+      "Dehaulm 10-15 days before harvesting for skin setting"
+    ],
+    "best_practices_hi": [
+      "प्रमाणित रोग-मुक्त बीज कंदों का उपयोग करें",
+      "कंद विकास के लिए उचित मिट्टी चढ़ाएं",
+      "जल भराव से बचें — कंद सड़न होती है",
+      "प्रसंस्करण के लिए 2-4°C पर शीत भंडारण में रखें",
+      "कटाई से 10-15 दिन पहले तने काटें"
+    ],
+    "pests": [
+      {
+        "name": "Late Blight",
+        "name_hi": "पछेती अंगमारी",
+        "severity": "High",
+        "treatment": "Spray Metalaxyl + Mancozeb (Ridomil Gold)"
+      },
+      {
+        "name": "Potato Tuber Moth",
+        "name_hi": "आलू कंदकीट",
+        "severity": "Medium",
+        "treatment": "Store dusted with Malathion"
+      },
+      {
+        "name": "Aphids",
+        "name_hi": "माहू",
+        "severity": "Medium",
+        "treatment": "Spray Thiamethoxam"
+      },
+      {
+        "name": "Black Scurf",
+        "name_hi": "काला पपड़ी रोग",
+        "severity": "Low",
+        "treatment": "Seed treatment with Boric acid"
+      }
+    ],
+    "fertilizer_schedule": [
+      {
+        "stage": "Basal",
+        "stage_hi": "बुवाई के समय",
+        "npk": "75-60-75 kg/ha",
+        "timing": "At planting"
+      },
+      {
+        "stage": "Earthing Up",
+        "stage_hi": "मिट्टी चढ़ाना",
+        "npk": "75-0-0 kg/ha",
+        "timing": "30 days after planting"
+      }
+    ]
+  },
+  {
+    "id": "mustard",
+    "name_en": "Mustard (Rapeseed)",
+    "name_hi": "सरसों",
+    "emoji": "💛",
+    "season": "Rabi",
+    "season_hi": "रबी",
+    "duration": "110-140 days",
+    "image": "/crops/mustard.jpg",
+    "soil_type": "Sandy loam, loam",
+    "soil_type_hi": "बलुई दोमट, दोमट",
+    "water_needs": "Low — 2-3 irrigations",
+    "water_needs_hi": "कम — 2-3 सिंचाई",
+    "temperature": "10-25°C",
+    "altitude": "Plains",
+    "states": [
+      "Rajasthan",
+      "Madhya Pradesh",
+      "Uttar Pradesh",
+      "Haryana",
+      "Gujarat"
+    ],
+    "yield_per_hectare": "1.2-2 tonnes",
+    "description_en": "Mustard is the most important oilseed crop of the Rabi season in India. Rajasthan alone contributes nearly 45% of India's total mustard production. The golden mustard fields are iconic in North India.",
+    "description_hi": "सरसों भारत में रबी सीजन की सबसे महत्वपूर्ण तिलहनी फसल है। अकेले राजस्थान भारत के कुल सरसों उत्पादन में लगभग 45% का योगदान देता है।",
+    "best_practices": [
+      "Sow in October for best results",
+      "Thin seedlings at 15 days for proper spacing",
+      "First irrigation at flowering stage is critical",
+      "Apply sulfur (40 kg/ha) for better oil content",
+      "Harvest when 75% pods turn yellowish-brown"
+    ],
+    "best_practices_hi": [
+      "सर्वोत्तम परिणामों के लिए अक्टूबर में बुवाई करें",
+      "उचित दूरी के लिए 15 दिन में पतला करें",
+      "फूल आने की अवस्था में पहली सिंचाई महत्वपूर्ण है",
+      "बेहतर तेल सामग्री के लिए सल्फर (40 किग्रा/हेक्टेयर) डालें",
+      "75% फलियां पीली-भूरी होने पर कटाई करें"
+    ],
+    "pests": [
+      {
+        "name": "Mustard Aphid",
+        "name_hi": "सरसों का माहू",
+        "severity": "High",
+        "treatment": "Spray Dimethoate or Oxydemeton methyl"
+      },
+      {
+        "name": "Painted Bug",
+        "name_hi": "चित्रित बग",
+        "severity": "Medium",
+        "treatment": "Dust with Malathion"
+      },
+      {
+        "name": "White Rust",
+        "name_hi": "सफेद रतुआ",
+        "severity": "Medium",
+        "treatment": "Spray Metalaxyl + Mancozeb"
+      },
+      {
+        "name": "Alternaria Blight",
+        "name_hi": "अल्टरनेरिया झुलसा",
+        "severity": "Medium",
+        "treatment": "Spray Mancozeb or Iprodione"
+      }
+    ],
+    "fertilizer_schedule": [
+      {
+        "stage": "Basal",
+        "stage_hi": "बुवाई के समय",
+        "npk": "40-40-20 kg/ha + 40 kg S/ha",
+        "timing": "At sowing"
+      },
+      {
+        "stage": "Top Dressing",
+        "stage_hi": "टॉप ड्रेसिंग",
+        "npk": "40-0-0 kg/ha",
+        "timing": "30 days after sowing"
+      }
+    ]
+  },
+  {
+    "id": "maize",
+    "name_en": "Maize (Corn)",
+    "name_hi": "मक्का",
+    "emoji": "🌽",
+    "season": "Kharif / Rabi",
+    "season_hi": "खरीफ / रबी",
+    "duration": "90-120 days",
+    "image": "/crops/maize.jpg",
+    "soil_type": "Well-drained loam, sandy loam",
+    "soil_type_hi": "अच्छी जल निकासी वाली दोमट",
+    "water_needs": "Moderate — Critical at tasseling",
+    "water_needs_hi": "मध्यम — झण्डा निकलने पर महत्वपूर्ण",
+    "temperature": "21-30°C",
+    "altitude": "Plains to 2700m",
+    "states": [
+      "Karnataka",
+      "Madhya Pradesh",
+      "Bihar",
+      "Rajasthan",
+      "Maharashtra"
+    ],
+    "yield_per_hectare": "5-8 tonnes",
+    "description_en": "Maize is the third most important cereal crop in India after rice and wheat. It is used as food, feed, and raw material for starch and ethanol industries.",
+    "description_hi": "मक्का चावल और गेहूं के बाद भारत की तीसरी सबसे महत्वपूर्ण अनाज फसल है। इसका उपयोग भोजन, चारे और स्टार्च उद्योग में होता है।",
+    "best_practices": [
+      "Use hybrid seeds for 30-40% higher yield",
+      "Critical irrigation at tasseling and grain filling",
+      "Intercrop with pulses for nitrogen fixation",
+      "Harvest at 20-25% grain moisture for seed quality",
+      "Store after drying to 12% moisture"
+    ],
+    "best_practices_hi": [
+      "30-40% अधिक उपज के लिए हाइब्रिड बीज का उपयोग करें",
+      "झण्डा निकलने और दाना भरने पर सिंचाई महत्वपूर्ण",
+      "नाइट्रोजन स्थिरीकरण के लिए दलहन के साथ अंतरफसल करें",
+      "बीज गुणवत्ता के लिए 20-25% नमी पर कटाई करें",
+      "12% नमी तक सुखाकर भंडारण करें"
+    ],
+    "pests": [
+      {
+        "name": "Fall Armyworm",
+        "name_hi": "फॉल सेनावर्म",
+        "severity": "High",
+        "treatment": "Spray Spinetoram or Chlorantraniliprole"
+      },
+      {
+        "name": "Stem Borer",
+        "name_hi": "तना छेदक",
+        "severity": "High",
+        "treatment": "Apply Carbofuran 3G in whorl"
+      },
+      {
+        "name": "Turcicum Leaf Blight",
+        "name_hi": "टर्सिकम पत्ती झुलसा",
+        "severity": "Medium",
+        "treatment": "Spray Mancozeb + Zineb"
+      },
+      {
+        "name": "Downy Mildew",
+        "name_hi": "मृदुरोमिल आसिता",
+        "severity": "Medium",
+        "treatment": "Seed treatment with Metalaxyl"
+      }
+    ],
+    "fertilizer_schedule": [
+      {
+        "stage": "Basal",
+        "stage_hi": "बुवाई के समय",
+        "npk": "40-60-40 kg/ha",
+        "timing": "At sowing"
+      },
+      {
+        "stage": "Knee Height",
+        "stage_hi": "घुटने की ऊंचाई",
+        "npk": "40-0-0 kg/ha",
+        "timing": "30 days after sowing"
+      },
+      {
+        "stage": "Tasseling",
+        "stage_hi": "झण्डा निकलना",
+        "npk": "40-0-0 kg/ha",
+        "timing": "50 days after sowing"
+      }
+    ]
+  },
+  {
+    "id": "onion",
+    "name_en": "Onion",
+    "name_hi": "प्याज",
+    "emoji": "🧅",
+    "season": "Rabi / Kharif",
+    "season_hi": "रबी / खरीफ",
+    "duration": "100-140 days",
+    "image": "/crops/onion.jpg",
+    "soil_type": "Sandy loam, friable",
+    "soil_type_hi": "बलुई दोमट, भुरभुरी",
+    "water_needs": "Moderate — Drip preferred",
+    "water_needs_hi": "मध्यम — ड्रिप सिंचाई पसंदीदा",
+    "temperature": "15-25°C",
+    "altitude": "Plains to 1200m",
+    "states": [
+      "Maharashtra",
+      "Karnataka",
+      "Madhya Pradesh",
+      "Gujarat",
+      "Rajasthan"
+    ],
+    "yield_per_hectare": "20-30 tonnes",
+    "description_en": "Onion is one of the most commercially important vegetable crops in India. Maharashtra accounts for about 30% of the total production. Onion prices are politically sensitive and affect food inflation.",
+    "description_hi": "प्याज भारत की सबसे महत्वपूर्ण व्यावसायिक सब्जी फसलों में से एक है। महाराष्ट्र कुल उत्पादन का लगभग 30% योगदान देता है।",
+    "best_practices": [
+      "Raise seedlings in nursery beds before transplanting",
+      "Stop irrigation 10 days before harvesting",
+      "Cure bulbs in shade for 10-15 days before storage",
+      "Store in well-ventilated structures",
+      "Use onion storage structures (bottom-ventilated) to reduce losses"
+    ],
+    "best_practices_hi": [
+      "रोपाई से पहले नर्सरी बेड में पौध तैयार करें",
+      "कटाई से 10 दिन पहले सिंचाई बंद करें",
+      "भंडारण से पहले 10-15 दिन छाया में सुखाएं",
+      "हवादार संरचनाओं में भंडारण करें",
+      "नुकसान कम करने के लिए वातित भंडारण ढांचों का उपयोग करें"
+    ],
+    "pests": [
+      {
+        "name": "Thrips",
+        "name_hi": "थ्रिप्स",
+        "severity": "High",
+        "treatment": "Spray Fipronil or Spinosad"
+      },
+      {
+        "name": "Purple Blotch",
+        "name_hi": "बैंगनी धब्बा",
+        "severity": "High",
+        "treatment": "Spray Mancozeb + Chlorothalonil"
+      },
+      {
+        "name": "Stemphylium Blight",
+        "name_hi": "स्टेम्फिलियम झुलसा",
+        "severity": "Medium",
+        "treatment": "Spray Hexaconazole"
+      },
+      {
+        "name": "Storage Rot",
+        "name_hi": "भंडारण सड़न",
+        "severity": "Medium",
+        "treatment": "Proper curing and ventilation"
+      }
+    ],
+    "fertilizer_schedule": [
+      {
+        "stage": "Basal (Nursery)",
+        "stage_hi": "नर्सरी",
+        "npk": "10-20-20 kg/ha",
+        "timing": "In nursery beds"
+      },
+      {
+        "stage": "Transplanting",
+        "stage_hi": "रोपाई",
+        "npk": "30-30-30 kg/ha",
+        "timing": "At transplanting"
+      },
+      {
+        "stage": "Bulbing",
+        "stage_hi": "कंद बनना",
+        "npk": "30-0-0 kg/ha",
+        "timing": "45 days after transplanting"
+      }
+    ]
+  },
+  {
+    "id": "soybean",
+    "name_en": "Soybean",
+    "name_hi": "सोयाबीन",
+    "emoji": "🫘",
+    "season": "Kharif",
+    "season_hi": "खरीफ",
+    "duration": "90-120 days",
+    "image": "/crops/soybean.jpg",
+    "soil_type": "Well-drained loam, black soil",
+    "soil_type_hi": "अच्छी जल निकासी वाली दोमट, काली मिट्टी",
+    "water_needs": "Low-Moderate — Rainfed mostly",
+    "water_needs_hi": "कम-मध्यम — अधिकतर वर्षा आधारित",
+    "temperature": "25-30°C",
+    "altitude": "Plains",
+    "states": [
+      "Madhya Pradesh",
+      "Maharashtra",
+      "Rajasthan",
+      "Karnataka",
+      "Telangana"
+    ],
+    "yield_per_hectare": "1.5-2.5 tonnes",
+    "description_en": "Soybean is India's leading oilseed crop for the Kharif season. Madhya Pradesh is the 'Soybean State' contributing over 50% of production. It also fixes atmospheric nitrogen, enriching the soil.",
+    "description_hi": "सोयाबीन खरीफ सीजन की भारत की प्रमुख तिलहनी फसल है। मध्य प्रदेश 'सोयाबीन राज्य' है जो 50% से अधिक उत्पादन में योगदान देता है।",
+    "best_practices": [
+      "Seed treatment with Rhizobium culture is essential",
+      "Sow with onset of monsoon (June-July)",
+      "Maintain row spacing of 30-45 cm",
+      "Avoid waterlogging — soybean is sensitive",
+      "Harvest when 95% pods turn brown"
+    ],
+    "best_practices_hi": [
+      "राइजोबियम कल्चर से बीज उपचार आवश्यक है",
+      "मानसून की शुरुआत के साथ बुवाई करें (जून-जुलाई)",
+      "30-45 सेमी पंक्ति दूरी बनाए रखें",
+      "जल भराव से बचें — सोयाबीन संवेदनशील है",
+      "95% फलियां भूरी होने पर कटाई करें"
+    ],
+    "pests": [
+      {
+        "name": "Stem Fly",
+        "name_hi": "तना मक्खी",
+        "severity": "High",
+        "treatment": "Seed treatment with Thiamethoxam"
+      },
+      {
+        "name": "Girdle Beetle",
+        "name_hi": "गर्डल भृंग",
+        "severity": "High",
+        "treatment": "Spray Triazophos"
+      },
+      {
+        "name": "Yellow Mosaic Virus",
+        "name_hi": "पीला मोज़ेक विषाणु",
+        "severity": "High",
+        "treatment": "Control whitefly, use resistant varieties"
+      },
+      {
+        "name": "Rust",
+        "name_hi": "रतुआ",
+        "severity": "Medium",
+        "treatment": "Spray Hexaconazole"
+      }
+    ],
+    "fertilizer_schedule": [
+      {
+        "stage": "Basal",
+        "stage_hi": "बुवाई के समय",
+        "npk": "20-60-40 kg/ha + 20 kg S/ha",
+        "timing": "At sowing"
+      }
+    ]
+  }
+]
