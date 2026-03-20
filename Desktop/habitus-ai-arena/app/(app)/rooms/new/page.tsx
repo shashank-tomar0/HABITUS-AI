@@ -1,12 +1,13 @@
 "use client"
 
-import { useState, useEffect } from "react"
+import { useState } from "react"
 import { useRouter } from "next/navigation"
 import { UploadDropzone } from "@/components/ui/upload-dropzone"
 import { api } from "@/lib/api"
 import { useStore } from "@/lib/store"
 import { toast } from "sonner"
-import { ArrowRight, CheckCircle, Scan, Box, Ruler } from "lucide-react"
+import { motion } from "framer-motion"
+import { CheckCircle, Scan, Box, Ruler, Sparkles, Loader2 } from "lucide-react"
 
 export default function NewRoomPage() {
   const router = useRouter()
@@ -18,35 +19,29 @@ export default function NewRoomPage() {
     dimensions: { width_cm: number; depth_cm: number; ceiling_cm: number }
   } | null>(null)
   const [scanStatus, setScanStatus] = useState("Initializing scan...")
-  const [file, setFile] = useState<File | null>(null)
 
   const statusMessages = [
     "Initializing scan...",
-    "Detecting objects with YOLOv8...",
-    "Mapping depth with MiDaS...",
-    "Computing spatial geometry...",
+    "Detecting objects with Vision Agent...",
+    "Mapping depth and spatial geometry...",
+    "Computing room dimensions...",
     "Building room graph...",
     "Scan complete!",
   ]
 
   const handleFile = async (f: File) => {
-    setFile(f)
-  }
-
-  const handleAnalyse = async () => {
-    if (!file) return
+    // Auto-trigger scan immediately on file upload
     setStep("scanning")
 
-    // Animate status messages
     let i = 0
     const interval = setInterval(() => {
       i++
       if (i < statusMessages.length) setScanStatus(statusMessages[i])
       else clearInterval(interval)
-    }, 1500)
+    }, 1200)
 
     try {
-      const result = await api.rooms.scan(file)
+      const result = await api.rooms.scan(f)
       clearInterval(interval)
       setScanStatus(statusMessages[statusMessages.length - 1])
       setScanResult({
@@ -55,8 +50,18 @@ export default function NewRoomPage() {
         dimensions: result.dimensions,
       })
       setRoomId(result.room_id)
-      setTimeout(() => setStep("results"), 500)
-    } catch (e) {
+
+      toast.success("Room analysed successfully!")
+
+      // Brief pause to show results, then auto-redirect
+      setTimeout(() => {
+        setStep("results")
+        // Auto-navigate after showing results for 1.5s
+        setTimeout(() => {
+          router.push(`/rooms/${result.room_id}?auto=true`)
+        }, 1500)
+      }, 500)
+    } catch {
       clearInterval(interval)
       toast.error("Scan failed. Please try again.")
       setStep("upload")
@@ -66,11 +71,15 @@ export default function NewRoomPage() {
   if (step === "scanning") {
     return (
       <div className="max-w-lg mx-auto text-center py-24">
-        <div className="relative w-20 h-20 mx-auto mb-8">
+        <motion.div
+          initial={{ opacity: 0, scale: 0.9 }}
+          animate={{ opacity: 1, scale: 1 }}
+          className="relative w-20 h-20 mx-auto mb-8"
+        >
           <div className="absolute inset-0 rounded-full border-2 border-foreground/20" />
           <div className="absolute inset-0 rounded-full border-2 border-foreground border-t-transparent animate-spin" />
           <Scan className="absolute inset-0 m-auto w-8 h-8 text-foreground" />
-        </div>
+        </motion.div>
         <h2 className="text-xl font-bold text-foreground">{scanStatus}</h2>
         <p className="mt-2 text-sm text-[var(--muted-foreground)]">
           Our AI agents are analysing your room...
@@ -79,7 +88,7 @@ export default function NewRoomPage() {
           {statusMessages.slice(0, -1).map((msg, i) => (
             <div
               key={msg}
-              className={`w-2 h-2 rounded-full transition-colors ${statusMessages.indexOf(scanStatus) >= i ? "bg-success" : "bg-[var(--muted)]"
+              className={`w-2.5 h-2.5 rounded-full transition-all duration-300 ${statusMessages.indexOf(scanStatus) >= i ? "bg-success scale-110" : "bg-[var(--muted)]"
                 }`}
             />
           ))}
@@ -91,12 +100,22 @@ export default function NewRoomPage() {
   if (step === "results" && scanResult) {
     return (
       <div className="max-w-lg mx-auto py-16">
-        <div className="text-center mb-8">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          className="text-center mb-8"
+        >
           <CheckCircle className="w-12 h-12 text-success mx-auto mb-4" />
           <h2 className="text-2xl font-bold text-foreground">Room analysed successfully</h2>
-        </div>
+          <p className="text-sm text-[var(--muted-foreground)] mt-2">Redirecting to designer...</p>
+        </motion.div>
 
-        <div className="space-y-4">
+        <motion.div
+          initial={{ opacity: 0, y: 10 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.2 }}
+          className="space-y-4"
+        >
           <div className="p-4 rounded-xl bg-[var(--card)] border border-[var(--border-color)]">
             <div className="flex items-center gap-3 mb-3">
               <Box className="w-5 h-5 text-[var(--muted-foreground)]" />
@@ -134,15 +153,12 @@ export default function NewRoomPage() {
               </div>
             </div>
           </div>
-        </div>
+        </motion.div>
 
-        <button
-          onClick={() => router.push(`/rooms/${scanResult.room_id}`)}
-          className="mt-6 w-full py-3 bg-foreground text-background rounded-lg font-medium flex items-center justify-center gap-2 hover:bg-foreground/90 transition-colors"
-        >
-          Continue to Design
-          <ArrowRight className="w-4 h-4" />
-        </button>
+        <div className="mt-6 flex items-center justify-center gap-2 text-sm text-[var(--muted-foreground)]">
+          <Loader2 className="w-4 h-4 animate-spin" />
+          Taking you to the designer...
+        </div>
       </div>
     )
   }
@@ -150,19 +166,24 @@ export default function NewRoomPage() {
   return (
     <div className="max-w-lg mx-auto py-8">
       <h1 className="text-2xl font-bold text-foreground mb-2">Scan a New Room</h1>
-      <p className="text-[var(--muted-foreground)] mb-8">Upload a photo and our AI agents will analyse the space.</p>
+      <p className="text-[var(--muted-foreground)] mb-8">
+        Upload a photo and our AI will instantly analyse the space and start designing.
+      </p>
 
       <UploadDropzone onFile={handleFile} isLoading={false} />
 
-      {file && (
-        <button
-          onClick={handleAnalyse}
-          className="mt-6 w-full py-3 bg-foreground text-background rounded-lg font-medium flex items-center justify-center gap-2 hover:bg-foreground/90 transition-colors"
-        >
-          <Scan className="w-4 h-4" />
-          Analyse Room
-        </button>
-      )}
+      <div className="mt-6 p-4 rounded-xl bg-[var(--card)] border border-[var(--border-color)]">
+        <div className="flex items-center gap-2 mb-2">
+          <Sparkles className="w-4 h-4 text-[var(--muted-foreground)]" />
+          <p className="text-sm font-medium text-foreground">How it works</p>
+        </div>
+        <ol className="text-xs text-[var(--muted-foreground)] space-y-1 list-decimal list-inside">
+          <li>Upload a room photo (JPEG, PNG, or WebP)</li>
+          <li>AI agents detect objects and map dimensions</li>
+          <li>Choose your style preferences</li>
+          <li>Get a photorealistic AI-rendered redesign</li>
+        </ol>
+      </div>
     </div>
   )
 }

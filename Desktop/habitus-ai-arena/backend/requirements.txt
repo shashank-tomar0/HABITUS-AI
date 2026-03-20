@@ -8,3 +8,5 @@ groq
 replicate
 httpx
 Pillow
+beautifulsoup4
+requests

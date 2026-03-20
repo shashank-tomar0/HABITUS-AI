@@ -3,7 +3,9 @@
 import { useEffect, useRef, useState } from "react"
 import { useParams, useRouter } from "next/navigation"
 import { useStore } from "@/lib/store"
-import { ArrowLeft, RotateCcw, ZoomIn, ZoomOut, Maximize2 } from "lucide-react"
+import { api } from "@/lib/api"
+import { toast } from "sonner"
+import { ArrowLeft, RotateCcw, ZoomIn, ZoomOut, Maximize2, Paintbrush, Send, Loader2 } from "lucide-react"
 
 export default function VRViewerPage() {
   const params = useParams()
@@ -11,16 +13,80 @@ export default function VRViewerPage() {
   const roomId = params.id as string
   const panoramaUrl = useStore((s) => s.panoramaUrl)
   const renderUrl = useStore((s) => s.renderUrl)
+  const sessionId = useStore((s) => s.sessionId)
+  const setRender = useStore((s) => s.setRender)
+  const setPanorama = useStore((s) => s.setPanorama)
   const containerRef = useRef<HTMLDivElement>(null)
   const rendererRef = useRef<unknown>(null)
   const sceneRef = useRef<unknown>(null)
   const cameraRef = useRef<unknown>(null)
+  const sphereMeshRef = useRef<unknown>(null)
   const animFrameRef = useRef<number>(0)
 
   const [isLoading, setIsLoading] = useState(true)
   const [error, setError] = useState("")
+  const [isEditing, setIsEditing] = useState(false)
+  const [selectedObj, setSelectedObj] = useState<string | null>(null)
+  const [editCommand, setEditCommand] = useState("")
+  const [editLoading, setEditLoading] = useState(false)
 
   const imageUrl = panoramaUrl || renderUrl || "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=2400&q=80"
+
+  // Reload texture helper
+  const reloadTexture = (url: string) => {
+    if (!sphereMeshRef.current) return
+    import("three").then((THREE) => {
+      const textureLoader = new THREE.TextureLoader()
+      textureLoader.crossOrigin = "anonymous"
+      textureLoader.load(url, (texture) => {
+        texture.colorSpace = THREE.SRGBColorSpace
+        const mesh = sphereMeshRef.current as any
+        if (mesh.material.map) mesh.material.map.dispose()
+        mesh.material.map = texture
+        mesh.material.needsUpdate = true
+      })
+    })
+  }
+
+  const handleVRTap = async (x: number, y: number) => {
+    if (!isEditing) return
+    try {
+      const result = await api.sessions.segment(sessionId || "current", {
+        render_url: imageUrl,
+        tap_x: x,
+        tap_y: y,
+      })
+      setSelectedObj(result.object_label)
+      toast.info(`Selected: ${result.object_label}`)
+    } catch {
+      setSelectedObj("furniture")
+      toast.info("Selected: furniture")
+    }
+  }
+
+  const handleVREdit = async () => {
+    if (!editCommand || !selectedObj) return
+    setEditLoading(true)
+    try {
+      const result = await api.sessions.edit(sessionId || "current", {
+        render_url: imageUrl,
+        mask_url: "",
+        command: editCommand,
+        operation: "replace",
+      })
+      // Update the panorama with the edited render
+      setPanorama(result.edited_render_url)
+      setRender(result.edited_render_url)
+      reloadTexture(result.edited_render_url)
+      toast.success("Edit applied!")
+      setEditCommand("")
+      setSelectedObj(null)
+    } catch {
+      toast.error("Edit failed")
+    } finally {
+      setEditLoading(false)
+    }
+  }
 
   useEffect(() => {
     if (!containerRef.current) return
@@ -66,6 +132,7 @@ export default function VRViewerPage() {
             const material = new THREE.MeshBasicMaterial({ map: texture })
             const sphere = new THREE.Mesh(geometry, material)
             scene.add(sphere)
+            sphereMeshRef.current = sphere
             setIsLoading(false)
           },
           undefined,
@@ -80,6 +147,7 @@ export default function VRViewerPage() {
             })
             const sphere = new THREE.Mesh(geometry, material)
             scene.add(sphere)
+            sphereMeshRef.current = sphere
             setIsLoading(false)
             setError("Image loading failed. Showing wireframe preview.")
           }
@@ -106,7 +174,18 @@ export default function VRViewerPage() {
           lat = Math.max(-85, Math.min(85, lat))
         }
 
-        const onPointerUp = () => { isDown = false }
+        const onPointerUp = (e: PointerEvent) => {
+          // If pointer didn't move much, treat as a tap (for editing)
+          const dx = Math.abs(e.clientX - startX)
+          const dy = Math.abs(e.clientY - startY)
+          if (dx < 5 && dy < 5 && container) {
+            const rect = container.getBoundingClientRect()
+            const nx = (e.clientX - rect.left) / rect.width
+            const ny = (e.clientY - rect.top) / rect.height
+            handleVRTap(nx, ny)
+          }
+          isDown = false
+        }
 
         const onWheel = (e: WheelEvent) => {
           e.preventDefault()
@@ -171,6 +250,7 @@ export default function VRViewerPage() {
         r.domElement.remove()
       }
     }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [imageUrl])
 
   const resetView = () => {
@@ -221,12 +301,18 @@ export default function VRViewerPage() {
 
       {/* Mode badge */}
       <div className="fixed top-4 left-1/2 -translate-x-1/2 z-50 px-4 py-1.5 bg-white/10 backdrop-blur-sm rounded-full text-white text-xs font-medium flex items-center gap-2">
-        <div className="w-2 h-2 rounded-full bg-green-400 animate-pulse" />
-        360° Immersive View
+        <div className={`w-2 h-2 rounded-full ${isEditing ? "bg-yellow-400" : "bg-green-400"} animate-pulse`} />
+        {isEditing ? "Edit Mode — Click to select object" : "360° Immersive View"}
       </div>
 
       {/* Right controls */}
       <div className="fixed top-4 right-4 z-50 flex items-center gap-2">
+        <button
+          onClick={() => setIsEditing(!isEditing)}
+          className={`p-2 backdrop-blur-sm rounded-lg text-white hover:bg-black/80 transition-colors ${isEditing ? "bg-yellow-500/60" : "bg-black/60"}`}
+        >
+          <Paintbrush className="w-4 h-4" />
+        </button>
         <button onClick={zoomIn} className="p-2 bg-black/60 backdrop-blur-sm rounded-lg text-white hover:bg-black/80">
           <ZoomIn className="w-4 h-4" />
         </button>
@@ -262,7 +348,34 @@ export default function VRViewerPage() {
       )}
 
       {/* Three.js canvas container */}
-      <div ref={containerRef} className="w-full h-full cursor-grab active:cursor-grabbing" />
+      <div ref={containerRef} className={`w-full h-full ${isEditing ? "cursor-crosshair" : "cursor-grab active:cursor-grabbing"}`} />
+
+      {/* Edit overlay at bottom */}
+      {isEditing && selectedObj && (
+        <div className="fixed bottom-20 left-1/2 -translate-x-1/2 z-50 w-full max-w-md px-4">
+          <div className="bg-black/80 backdrop-blur-xl rounded-xl p-4 border border-white/10">
+            <p className="text-white text-sm mb-3">
+              Editing: <span className="text-yellow-400 font-medium">{selectedObj}</span>
+            </p>
+            <div className="flex gap-2">
+              <input
+                value={editCommand}
+                onChange={(e) => setEditCommand(e.target.value)}
+                placeholder="e.g. Make it blue, Replace with modern sofa..."
+                className="flex-1 px-3 py-2 bg-white/10 text-white rounded-lg text-sm placeholder:text-white/40 focus:outline-none focus:ring-2 focus:ring-white/30"
+                onKeyDown={(e) => e.key === "Enter" && handleVREdit()}
+              />
+              <button
+                onClick={handleVREdit}
+                disabled={editLoading || !editCommand}
+                className="px-4 py-2 bg-white text-black rounded-lg text-sm font-medium disabled:opacity-50 flex items-center gap-1"
+              >
+                {editLoading ? <Loader2 className="w-4 h-4 animate-spin" /> : <Send className="w-4 h-4" />}
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
 
       {/* Bottom instructions */}
       <div className="fixed bottom-6 left-1/2 -translate-x-1/2 z-50">
@@ -270,6 +383,12 @@ export default function VRViewerPage() {
           <span className="opacity-60">← Drag to look around</span>
           <div className="w-1 h-1 rounded-full bg-white/30" />
           <span className="opacity-60">Scroll to zoom →</span>
+          {isEditing && (
+            <>
+              <div className="w-1 h-1 rounded-full bg-white/30" />
+              <span className="opacity-60 text-yellow-300">Click to select object</span>
+            </>
+          )}
         </div>
       </div>
     </div>

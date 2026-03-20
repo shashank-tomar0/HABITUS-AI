@@ -21,6 +21,7 @@ export interface Product {
   imageUrl: string
   category: string
   dimensions?: { width: number; depth: number; height: number }
+  buyUrl?: string
 }
 
 export interface EditAction {

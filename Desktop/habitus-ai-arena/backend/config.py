@@ -14,5 +14,6 @@ class Settings:
     REPLICATE_API_TOKEN: str = os.getenv("REPLICATE_API_TOKEN", "")
     SUPABASE_URL: str = os.getenv("SUPABASE_URL", "")
     SUPABASE_KEY: str = os.getenv("SUPABASE_KEY", "")
+    HUGGINGFACE_API_KEY: str = os.getenv("HUGGINGFACE_API_KEY", "")
 
 settings = Settings()

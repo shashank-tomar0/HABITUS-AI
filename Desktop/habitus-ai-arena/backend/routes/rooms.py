@@ -11,6 +11,7 @@ from backend.agents.vision import analyze_room_image
 from backend.agents.style import analyze_style
 from backend.agents.layout import generate_layouts, PRODUCT_CATALOG
 from backend.agents.render import generate_render
+from backend.agents.ar import generate_3d_model
 from backend.db import db
 
 router = APIRouter()
@@ -160,6 +161,93 @@ async def render(room_id: str, body: RenderBody):
         "data": {
             "render_url": render_result["render_url"],
             "panorama_url": render_result["panorama_url"],
+            "took_ms": int((time.time() - start) * 1000),
+        }
+    }
+
+
+class ScoreBody(BaseModel):
+    session_id: str
+
+
+@router.get("/{room_id}/score")
+async def score(room_id: str, session_id: Optional[str] = None):
+    """Score a generated design across 5 quality dimensions."""
+    from backend.agents.score import score_design
+    start = time.time()
+
+    room = rooms_db.get(room_id, {})
+    analysis = room.get("analysis", {})
+    # Use the session_id if provided, otherwise try to find the most recent session
+    session = sessions_db.get(session_id) if session_id else list(sessions_db.values())[-1] if sessions_db else {}
+    style_data = session.get("style", {})
+    layout_data = {"layouts": session.get("layouts", [])}
+
+    result = score_design(analysis, style_data, layout_data)
+
+    return {
+        "status": "success",
+        "data": {
+            **result.model_dump(),
+            "took_ms": int((time.time() - start) * 1000),
+        }
+    }
+
+
+class MoodBody(BaseModel):
+    session_id: str
+    time_of_day: str = "evening"  # morning, afternoon, evening, night
+
+
+@router.post("/{room_id}/mood")
+async def mood_render(room_id: str, body: MoodBody):
+    """Re-render with different lighting/mood."""
+    start = time.time()
+
+    session = sessions_db.get(body.session_id, {})
+    style_result = session.get("style", {"style_cluster": "modern minimalist"})
+    room = rooms_db.get(room_id, {})
+    analysis = room.get("analysis", {})
+
+    # Modify style with mood
+    mood_style = {**style_result}
+    mood_map = {
+        "morning": "bright natural morning sunlight streaming through windows, warm golden hour",
+        "afternoon": "bright afternoon daylight, clear and well-lit",
+        "evening": "warm evening ambient lighting, table lamps glowing, cozy atmosphere",
+        "night": "dramatic night scene, accent lighting, moonlight through windows, intimate mood",
+    }
+    mood_style["mood_prompt"] = mood_map.get(body.time_of_day, mood_map["evening"])
+
+    render_result = await generate_render(mood_style, analysis, None)
+
+    return {
+        "data": {
+            "render_url": render_result["render_url"],
+            "time_of_day": body.time_of_day,
+            "took_ms": int((time.time() - start) * 1000),
+        }
+    }
+
+
+class ARBody(BaseModel):
+    image_url: str
+
+
+@router.post("/{room_id}/ar")
+async def generate_ar(room_id: str, body: ARBody):
+    """Generate a 3D model for AR view using Free HF API."""
+    start = time.time()
+    
+    # Run AR Agent
+    result = await generate_3d_model(body.image_url)
+    
+    if "error" in result:
+        return {"error": result["error"], "took_ms": int((time.time() - start) * 1000)}
+
+    return {
+        "data": {
+            "model_url": result["model_url"],
             "took_ms": int((time.time() - start) * 1000),
         }
     }

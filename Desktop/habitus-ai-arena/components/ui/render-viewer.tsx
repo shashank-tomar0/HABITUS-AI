@@ -33,14 +33,20 @@ export function RenderViewer({ renderUrl, onTap, isEditing = false }: RenderView
           }`}
         onClick={handleClick}
       >
-        <Image
-          src={displayUrl}
-          alt="Room render"
-          width={1200}
-          height={800}
-          className="w-full h-auto object-cover"
-          unoptimized
-        />
+        {displayUrl ? (
+          <Image
+            src={displayUrl}
+            alt="Room render"
+            width={1200}
+            height={800}
+            className="w-full h-auto object-cover"
+            unoptimized
+          />
+        ) : (
+          <div className="w-full h-[800px] flex flex-col items-center justify-center bg-[var(--card)] text-[var(--muted-foreground)]">
+            <span className="text-sm">No image available</span>
+          </div>
+        )}
 
         {/* Tap position indicator */}
         {tapPosition && isEditing && (
